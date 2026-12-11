@@ -16,11 +16,11 @@
     <observation code="TEMP" unit="°C">39.1</observation>
   </patient>
   <patient id="P-102" status="stable">
-    <name>Melaine Harrison</name>
-    <ward>Cardiology</ward>
-    <condition>Post-operative monitoring</condition>
+    <name>Maya Lin</name>
+    <ward>General</ward>
+    <condition>Mild asthma</condition>
     <contact>
-      <phone>555-0188</phone>
+      <phone>555-0143</phone>
       <preferredLanguage>English</preferredLanguage>
     </contact>
     <allergies/>
