@@ -7,16 +7,16 @@ const roundtripResult = document.querySelector("#roundtrip-result");
 
 // Called by app.js when someone clicks "View JSON message" on a card.
 function showJsonMessage(patient) {
-  // TODO 9 — Serialize: convert the patient object into JSON text.
-  //   Use JSON.stringify(patient, null, 2)  (the 2 adds indentation so it is readable).
-  //   Then show it in the panel with messageOutput.textContent = message;
-  const message = "";
+  // TODO 9 — Serialize
+  const message = JSON.stringify(patient, null, 2);
+  messageOutput.textContent = message;
 
-  // TODO 10 — Deserialize: prove the message survives the round trip.
-  //   Parse message back with JSON.parse(message) into a variable called received.
-  //   If received.id === patient.id, set roundtripResult.textContent to
-  //   "Round trip OK: " + received.id + " parsed back from JSON text."
-  //   (A real receiving system would do this after the message travels over HTTP.)
+  // TODO 10 — Deserialize
+  const received = JSON.parse(message);
+  if (received.id === patient.id) {
+    roundtripResult.textContent =
+      "Round trip OK: " + received.id + " parsed back from JSON text.";
+  }
 }
 
 // Provided: compares the size of the XML file (Week 3 format) and the JSON file.
